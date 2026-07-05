@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>al- wahda core commitee</title>
+</head>
+    
+    <body>
+       
+   
+    
+   
+
+    <div class="button-row">
+        <button onclick="changingsection('cm')">cm</button>
+        <button onclick="changingsection('points')">points</button>
+        <button onclick="changingsection('report')">report</button>
+    </div>
+    
+    <div id="cm">
+        <h1>welcome to al-wahda mates 28th batch</h1>
+
+         <img src="images (1).jpg" class="profile-image" type="muslim boy">
+         <h3>tayal tufail</h3>
+        
+        
+        
+    </div>s
+    <div id="points">
+        points section
+        
+
+
+
+    </div>
+    <div id="report">
+      report section
+    
+
+
+    </div>
+    
+    <style>
+        .profile-image{
+            display: flex;
+            
+            width: 200px;
+            height: 200px;
+            border-radius: 100px;
+            margin-left:20%;
+            margin-top: 20px;
+            object-fit: cover;
+
+        }
+        h3{
+        display: block;
+    clear: both;
+    margin-top: 10px; 
+    font-size: 40px;  
+    color: #333;      
+    width: 100%;
+        }
+     #cm,#points,#report{
+        display: none;
+        color: rgb(243, 234, 234);
+        }
+    
+            
+        body{
+            width: 100vw;
+            height: 100vh;
+            margin: 0px;
+            padding: 30px;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            flex-direction: column;
+            
+            
+            
+
+            }
+
+
+            h1{
+                font-size: 100px;
+                color: rgb(76, 76, 226);
+                font-style: oblique;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                font-weight: bold;
+                align-items: center;
+
+
+             }
+             button{
+                font-size: 100px;
+                border-radius: 12%;
+                width: 400px;
+        
+
+             }
+             .button-row{
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                gap: 20px;
+
+             }
+        
+             
+            </style>
+
+            <script>
+
+
+        function changingsection(sectionid){
+        document.getElementById('cm').style.display='none';
+        document.getElementById('points').style.display='none';
+        document.getElementById('report').style.display='none';
+        document.getElementById(sectionid).style.display='block';
+        
+       }
+
+      </script>
+      </body>
+       </html>
+
